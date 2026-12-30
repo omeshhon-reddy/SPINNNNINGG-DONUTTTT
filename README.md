@@ -2,4 +2,6 @@
 
 https://github.com/user-attachments/assets/4974dbb8-a118-4589-bca3-7880fe1f73bd
 
-  https://search.brave.com/go/v1#AUzZ0YlrUo43azUjtAEsAKVk4YoXwhDc5NpUKOq9gSgt75ARolpkrZvw3mYN11qfBFJA9OBW9PNg1oVqUnErqwakgbZ2DV_8_-dp3A75sG6DlrnmR4hB5KUFo7oNC_4EmEJUa7f-y2PRSbHW2HT5mp4X5nGYQp3bWG1zxobRcv43DcWs80dqeJfeuczRSvZUY4BZ1ckfKq6XvZ4BiSJ7rC4uDg
+Reference-
+"Donut math: how donut.c works" blog post by Andy Sloane:
+  https://www.a1k0n.net/2011/07/20/donut-math.html
